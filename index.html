@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY PROJECT</title>
+  <!----link tailwind-->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!---- cnd link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <!---Flow bite link-->
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+
+</head>
+
+<body>
+
+  <!----Header-->
+  <div class=" px-40 py-2">
+    <div class="">
+      <nav class="flex items-center justify-between flex-wrap p-6">
+        <div class="flex w-70 items-center flex-shrink-0 text-white mr-40 object-cover">
+          <img src="./img/logo dom shirt.jpg" alt="">
+          <span class="font-semibold text-xl tracking-tight"></span>
+        </div>
+        <div class="block lg:hidden">
+          <button
+            class="flex items-center px-3 py-2 border rounded text-teal-200 border-teal-400 hover:text-white hover:border-white">
+            <svg class="fill-current h-3 w-3" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+              <title>Menu</title>
+              <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z" />
+            </svg>
+          </button>
+        </div>
+        <div class="w-full  block flex-grow lg:flex lg:items-center lg:w-auto">
+          <div class="text-sm lg:flex-grow flex">
+            <a href="#responsive-header" class="block mt-4 lg:inline-block lg:mt-0 text-lg mr-4 hover:text-teal-500">
+              Home
+            </a>
+            <a href="#responsive-header" class="block mt-4 lg:inline-block lg:mt-0 text-lg mx-5 hover:text-teal-500">
+              Company
+            </a>
+            <a href="#responsive-header" class="block mt-4 lg:inline-block lg:mt-0 text-lg mx-5 hover:text-teal-500">
+              Products
+            </a>
+            <a href="#responsive-header" class="block mt-4 lg:inline-block lg:mt-0 text-lg mx-5 hover:text-teal-500">
+              Blog
+            </a>
+            <a href="#responsive-header" class="block mt-4 lg:inline-block lg:mt-0 text-lg mx-5 hover:text-teal-500">
+              Pages
+            </a>
+            <a href="#responsive-header" class="block mt-4 lg:inline-block lg:mt-0 text-lg mx-5 hover:text-teal-500">
+              Contact
+            </a>
+
+          </div>
+          <div class="">
+            <a href="#">
+              <button
+                class="bg-teal-500 border-none text-white font-bold py-2 px-8 rounded-full transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+                Get Start
+              </button>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <!----Text Home-->
+  <div class="flex items-center justify-center mt-5">
+    <h3 class="font-bold text-5xl w-1/2 text-center mt-5">Welcome to Dom Shirt!</h3>
+  </div>
+  <div class="flex items-center justify-center mt-5">
+    <p class="mt-3 text-center w-1/2 text-gray-500">
+      Your go-to destination for stylish, high-quality shirts that match your vibe.
+      Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+      Browse our collections and find your next favorite shirt today!
+    </p>
+  </div>
+
+  <!----Text Home 2 -->
+  <div class="flex items-center justify-center mt-5 mb-5">
+    <img class="w-1/2" src="./img/d2.jpg" alt="">
+  </div>
+  <div class="flex items-center justify-center mt-5 py-2">
+    <p class="text-lg">Welcome to Dom Shirt – Let us solve your style with the perfect shirt.</p>
+  </div>
+
+  <!----Slide -->
+  <div class="px-40">
+    <div id="default-carousel" class="relative w-full " data-carousel="slide">
+      <!-- Carousel wrapper -->
+      <div class="relative h-40 overflow-hidden rounded-lg md:h-40">
+        <!-- Item 1 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+          <div class="flex">
+            <img class=" w-40 mx-8" src="./img/fb.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/ig.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/yt.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/tw.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/t11.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/zen.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/lang.jpg" alt="">
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+          <div class="flex">
+            <img class=" w-40 mx-8" src="./img/fb.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/ig.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/yt.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/tw.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/t11.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/zen.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/lang.jpg" alt="">
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+          <div class="flex">
+            <img class=" w-40 mx-8" src="./img/fb.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/ig.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/yt.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/tw.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/t11.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/zen.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/lang.jpg" alt="">
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+          <div class="flex">
+            <img class=" w-40 mx-8" src="./img/fb.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/ig.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/yt.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/tw.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/t11.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/zen.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/lang.jpg" alt="">
+          </div>
+        </div>
+        <!-- Item 5 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+          <div class="flex">
+            <img class=" w-40 mx-8" src="./img/fb.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/ig.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/yt.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/tw.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/t11.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/zen.jpg" alt="">
+            <img class=" w-40 mx-8" src="./img/lang.jpg" alt="">
+          </div>
+        </div>
+
+      </div>
+      <!-- Slider indicators -->
+      <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+        <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1"
+          data-carousel-slide-to="0"></button>
+        <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2"
+          data-carousel-slide-to="1"></button>
+        <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3"
+          data-carousel-slide-to="2"></button>
+        <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4"
+          data-carousel-slide-to="3"></button>
+        <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 5"
+          data-carousel-slide-to="4"></button>
+      </div>
+    </div>
+  </div>
+
+  <!--- Platform -->
+  <div class="px-40 mt-5 mb-5 bg-gray-100 py-8">
+    <div class="grid grid-cols-3 gap-4">
+      <div class="col-span-1">
+        <h3 class="text-4xl font-bold">Welcome to Dom Shirt – Let us solve your style with the perfect shirt.</h3><br>
+        <p class="text-gray-500 mb-5">Your go-to destination for stylish, high-quality shirts that match your vibe.
+          Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+          Browse our collections and find your next favorite shirt today!</p>
+        <button
+          class="bg-teal-500 text-white font-bold py-3 px-8 rounded-full transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+          Try for Free !
+        </button>
+      </div>
+      <div class="col-span-2 mx-8">
+        <div class="grid grid-rows-2 grid-flow-col gap-8">
+          <div
+            class="bg-white p-4 shadow-lg rounded-sm transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+            <div class="flex items-center ">
+              <i class="fa-brands fa-mixcloud text-teal-500 text-4xl"></i>
+              <p class="text-2xl mx-6 font-bold">Cloud Support</p>
+            </div>
+            <p class="text-gray-400 mx-18 mt-2">Your go-to destination for stylish, high-quality shirts that match your
+              vibe.</p>
+          </div>
+          <div
+            class="bg-white p-4 shadow-lg rounded-sm transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+            <div class="flex items-center">
+              <i class="fa-solid fa-headset mx-2 text-teal-500 text-4xl"></i>
+              <p class="text-2xl mx-4 font-bold">24h Service</p>
+            </div>
+            <p class="text-gray-400 mx-18 mt-2">Your go-to destination for stylish, high-quality shirts that match your
+              vibe.</p>
+          </div>
+          <div
+            class="bg-white p-4 shadow-lg rounded-sm transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+            <div class="flex items-center">
+              <i class="fa-solid fa-compact-disc text-teal-500 text-4xl mx-1"></i>
+              <p class="text-2xl mx-6 font-bold">Object Oriented</p>
+            </div>
+            <p class="text-gray-400 mx-18 mt-2">Your go-to destination for stylish, high-quality shirts that match your
+              vibe.</p>
+          </div>
+          <div
+            class="bg-white p-4 shadow-lg rounded-sm transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+            <div class="flex items-center">
+              <i class="fa-solid fa-thumbs-up text-teal-500 text-4xl mx-1"></i>
+              <p class="text-2xl mx-6 font-bold">Faster Response</p>
+            </div>
+            <p class="text-gray-400 mx-18 mt-2">Your go-to destination for stylish, high-quality shirts that match your
+              vibe.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--- teamwork -->
+  <div class="px-40 justify-center items-center flex mt-8 mb-8">
+    <div class="w-3/4">
+      <h2 class="text-center text-4xl font-bold">Team Work</h2>
+      <p class="text-center text-md mt-3 text-gray-400">Work Team</p>
+      <div class="mt-5 ">
+        <img class="object-cover rounded-xl shadow-lg" src="./img/team work.jpg" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!--- digital -->
+  <div class="px-40 bg-gray-300 mt-8 mb-8">
+    <div class="grid grid-cols-2 ">
+      <div class="w-full pt-8">
+        <h3 class="text-4xl font-bold">Welcome to Dom Shirt!</h3><br>
+        <p class="text-gray-500 w-3/4">Your go-to destination for stylish, high-quality shirts that match your vibe.
+          Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+          Browse our collections and find your next favorite shirt today!
+        </p>
+      </div>
+      <div class="w-full">
+
+        <div id="default-carousel" class="relative w-full" data-carousel="slide">
+          <!-- Carousel wrapper -->
+          <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
+            <!-- Item 1 -->
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+              <img src="./img/s1.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="...">
+            </div>
+            <!-- Item 2 -->
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+              <img src="./img/s2.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="...">
+            </div>
+            <!-- Item 3 -->
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+              <img src="./img/s3.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="...">
+            </div>
+          </div>
+          <!-- Slider indicators -->
+          <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1"
+              data-carousel-slide-to="0"></button>
+            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2"
+              data-carousel-slide-to="1"></button>
+            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3"
+              data-carousel-slide-to="2"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--- Owned Info -->
+  <div class="px-40 mt-20 mb-8">
+    <div class="grid grid-cols-2">
+      <div class="w-full">
+        <img class="rounded" src="./img/d2.jpg" alt="">
+      </div>
+      <div class="w-full">
+        <h3 class="font-bold text-5xl mx-5">Welcome to Dom Shirt!</h3><br>
+        <p class="mx-5 text-gray-500">Your go-to destination for stylish, high-quality shirts that match your vibe.
+          Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+          Browse our collections and find your next favorite shirt today!
+          Your go-to destination for stylish, high-quality shirts that match your vibe.
+          Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+          Browse our collections and find your next favorite shirt today!</p>
+      </div>
+    </div>
+  </div>
+
+  <!--- Owned Info 2-->
+  <div class="px-40 mt-20 mb-8 bg-gray-300 ">
+    <div class="grid grid-cols-2">
+      <div class="w-full pt-8">
+        <h3 class="font-bold text-5xl mx-5">Welcome to Dom Shirt!</h3><br>
+        <p class="mx-5 text-gray-500">Your go-to destination for stylish, high-quality shirts that match your vibe.
+          Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+          Browse our collections and find your next favorite shirt today!
+          Your go-to destination for stylish, high-quality shirts that match your vibe.
+          Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+          Browse our collections and find your next favorite shirt today!</p>
+      </div>
+      <div class="w-full">
+        <img class="rounded" src="./img/d1.jpg" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!--- Trust by user -->
+  <div class="px-40 justify-center items-center flex mt-8 mb-8 bg-gray-200 py-4">
+    <div class="w-1/2">
+      <h2 class="text-center text-4xl font-bold">Trust by thoes you trust</h2>
+      <p class="text-center text-md mt-3 text-gray-400">Work Team
+        Your go-to destination for stylish, high-quality shirts that match your vibe.
+        Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+      </p>
+
+      <div class="bg-gray-200 justify-center items-center flex mt-8">
+        <div id="default-carousel" class="relative w-full mt-8" data-carousel="slide">
+          <!-- Carousel wrapper -->
+          <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
+            <!-- Item 1 -->
+            <div class="hidden duration-700 ease-in-out flex justify-between" data-carousel-item>
+              <!--- P. UDOM -->
+              <div class="justify-center items-center w-full text-lg text-center pt-5">
+                <p>Your go-to destination for stylish, high-quality shirts that match your vibe.
+                  Whether you're dressing up or keeping it casual.</p>
+                <div class="justify-center items-center flex mt-5">
+                  <div class="rounded-full w-20 h-20 justify-center items-center flex ">
+                    <img class="rounded-full w-20 h-20 object-cover" src="./img/1.jpg" alt="">
+                  </div>
+                </div>
+                <div class="justify-center items-center mt-5">
+                  <h3 class="font-bold text-2xl">P. UDOM</h3>
+                  <p>Pros Smos</p>
+                </div>
+              </div>
+              <!--- LA NG -->
+              <div class="justify-center items-center w-full text-lg text-center pt-5">
+                <p>Your go-to destination for stylish, high-quality shirts that match your vibe.
+                  Whether you're dressing up or keeping it casual.</p>
+                <div class="justify-center items-center flex mt-5">
+                  <div class="rounded-full w-20 h-20 justify-center items-center flex ">
+                    <img class="rounded-full w-20 h-20 object-cover" src="./img/photo_2025-07-07_12-24-29.jpg" alt="">
+                  </div>
+                </div>
+                <div class="justify-center items-center mt-5">
+                  <h3 class="font-bold text-2xl">Besdong</h3>
+                  <p> >< </p>
+                </div>
+              </div>
+            </div>
+            <!-- Item 1 -->
+            <div class="hidden duration-700 ease-in-out flex justify-between" data-carousel-item>
+              <!--- P. UDOM -->
+              <div class="justify-center items-center w-full text-lg text-center pt-5">
+                <p>Your go-to destination for stylish, high-quality shirts that match your vibe.
+                  Whether you're dressing up or keeping it casual.</p>
+                <div class="justify-center items-center flex mt-5">
+                  <div class="rounded-full w-20 h-20 justify-center items-center flex ">
+                    <img class="rounded-full w-20 h-20 object-cover" src="./img/1.jpg" alt="">
+                  </div>
+                </div>
+                <div class="justify-center items-center mt-5">
+                  <h3 class="font-bold text-2xl">P. UDOM</h3>
+                  <p>Pros Smos</p>
+                </div>
+              </div>
+              <!--- LA NG -->
+              <div class="justify-center items-center w-full text-lg text-center pt-5">
+                <p>Your go-to destination for stylish, high-quality shirts that match your vibe.
+                  Whether you're dressing up or keeping it casual.</p>
+                <div class="justify-center items-center flex mt-5">
+                  <div class="rounded-full w-20 h-20 justify-center items-center flex ">
+                    <img class="rounded-full w-20 h-20 object-cover" src="./img/photo_2025-07-07_12-24-29.jpg" alt="">
+                  </div>
+                </div>
+                <div class="justify-center items-center mt-5">
+                  <h3 class="font-bold text-2xl">Besdong</h3>
+                  <p> >< </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slider indicators -->
+          <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1"
+              data-carousel-slide-to="0"></button>
+            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2"
+              data-carousel-slide-to="1"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!----Intgrate -->
+  <div class="px-40 justify-center items-center flex mt-8 mb-8 py-4">
+    <div class="w-1/2">
+      <h2 class="text-center text-4xl font-bold">Integrate with all the tools your teams love using</h2>
+      <p class="text-center text-md mt-3 text-gray-400">Work Team
+        Your go-to destination for stylish, high-quality shirts that match your vibe.
+        Whether you're dressing up or keeping it casual, we've got the perfect fit for every occasion.
+      </p>
+    </div>
+  </div>
+  <!----Intgrate logo-->
+  <div class="px-40 justify-center items-center flex mb-8 py-4 ">
+    <div class="grid grid-cols-5 grid-rows-2 gap-6">
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img class="" src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+      <div
+        class="px-8 w-64 rounded-lg py-5 shadow-lg bg-white transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+        <img src="./img/logo dom shirt.jpg" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!----Img down Intgrate logo-->
+  <div class="w-full mb-5 mt-20 items-center justify-center flex">
+    <img class="object-cover" src="./img/d1.jpg" alt="">
+  </div>
+
+  <!----gets start-->
+  <div class="px-40 justify-center items-center flex mt-20 mb-8 py-4">
+    <div class="w-1/2">
+      <h2 class="text-center text-5xl font-bold">Ready to get started</h2>
+      <p class="text-center text-md mt-5 text-gray-400">Work Team
+        Your go-to destination for stylish, high-quality shirts that match your vibe.
+      </p>
+      <div class="items-center justify-center px-40 py-8 flex">
+        <button
+          class="bg-teal-500 text-white font-bold py-3 px-8 rounded-full transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+          Contact Us
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!----footer-->
+  <div class="px-40 bg-gray-200 mt-8 py-4">
+    <div class="grid grid-cols-4 gap-4">
+      <div class="mt-4">
+        <h3 class="font-bold text-4xl">Company</h3>
+        <ul class="mt-5">
+          <li><a class="text-gray-500 text-lg hover:text-teal-500" href="">About</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">Team</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">How It Works</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">Career</a></li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-bold text-4xl">Product</h3>
+        <ul class="mt-5">
+          <li><a class="text-gray-500 text-lg hover:text-teal-500" href="">CRM</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">Help Desk</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">Workplace</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">Analytics</a></li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-bold text-4xl">Support</h3>
+        <ul class="mt-5">
+          <li><a class="text-gray-500 text-lg hover:text-teal-500" href="">FAQ</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">Contact</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">Privacy Policy</a></li>
+          <li class="mt-3"><a class="text-gray-500 text-lg hover:text-teal-500" href="">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <img class="object-cover" src="./img/logo dom shirt.jpg" alt="">
+        <p class="text-gray-500 mt-8">we've got the perfect fit for every occasion.
+          Browse our collections and find your next favorite shirt today!</p>
+        <div class="flex items-center justify-center mt-3">
+          <div
+            class="w-12 h-12 p-2 mx-1 rounded-full border border-teal-500 items-center justify-center flex transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+            <i class="fa-brands fa-facebook text-3xl text-teal-500"></i>
+          </div>
+          <div
+            class="w-12 h-12 p-2 mx-1 rounded-full border border-teal-500 items-center justify-center flex transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+            <i class="fa-brands fa-twitter text-3xl text-teal-500"></i>
+          </div>
+          <div
+            class="w-12 h-12 p-2 mx-1 rounded-full border border-teal-500 items-center justify-center flex transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+            <i class="fa-brands fa-github text-3xl text-teal-500"></i>
+          </div>
+          <div
+            class="w-12 h-12 p-2 mx-1 rounded-full border border-teal-500 items-center justify-center flex transform motion-safe:hover:-translate-y-1 motion-safe:hover:scale-110 transition ease-in-out duration-300">
+            <i class="fa-brands fa-linkedin text-3xl text-teal-500"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="mt-10 text-gray-400">
+    <div class="px-40 justify-center items-center flex mt-4 mb-4 py-4">
+      <p>Copyright by your company | Theme by</p>
+      <a href="#" class="text-blue-600 visited:text-purple-600 underline ml-1">P. UDOM</a>
+    </div>
+  </div>
+
+</body>
+<!---script flowbite-->
+<script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+</html>
